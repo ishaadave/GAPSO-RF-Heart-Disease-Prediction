@@ -1,0 +1,14 @@
+feature,selected
+Age,0
+Sex,0
+Cp,1
+Trestbps,1
+Chol,0
+Fbs,1
+Restecg,1
+Thalach,0
+Exang,0
+Oldpeak,1
+Slope,1
+Ca,1
+Thal,1

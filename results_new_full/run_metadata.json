@@ -1,0 +1,10 @@
+{
+  "mode": "full",
+  "scope": "comparison",
+  "seed": 20261129,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "unique_mask_budget": 40,
+  "meaningful_improvement": "Predeclared: mean outer ROC-AUC gain >=0.02 with no higher mean feature count. Feature and time changes are independent outcomes.",
+  "leakage_control": "Preprocessing and search fitness are fit only on each inner-training partition; outer test rows are used only once after refit."
+}

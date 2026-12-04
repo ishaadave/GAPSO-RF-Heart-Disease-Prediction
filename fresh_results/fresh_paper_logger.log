@@ -1,0 +1,9 @@
+  dataset    validation    feature_setting  accuracy_percent  precision_percent  recall_percent  roc_auc_percent
+Cleveland    10-fold CV       all_features         83.139785          82.730927       87.941176        90.125040
+Cleveland    10-fold CV fixed_paper_subset         86.387097          86.922453       89.742647        90.448550
+Cleveland 70/30 holdout       all_features         80.439560          80.139804       85.600000        88.770732
+Cleveland 70/30 holdout fixed_paper_subset         81.978022          81.699055       86.800000        88.726829
+  Statlog    10-fold CV       all_features         82.962963          84.120047       77.500000        89.111111
+  Statlog    10-fold CV fixed_paper_subset         82.222222          83.590576       75.833333        88.888889
+  Statlog 70/30 holdout       all_features         85.679012          86.869499       80.555556        92.061728
+  Statlog 70/30 holdout fixed_paper_subset         84.197531          85.447454       77.777778        91.888889

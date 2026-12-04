@@ -1,0 +1,15 @@
+{
+  "command": "python fresh_paper_logger.py",
+  "source": "source_snapshot/evaluate.py and data_loader.py",
+  "preprocessing": "MinMaxScaler is fit before split in source data_loader.get_preprocessed_data",
+  "rf": {
+    "n_estimators": 1000,
+    "max_depth": 10,
+    "min_samples_split": 4,
+    "min_samples_leaf": 2,
+    "criterion": "gini"
+  },
+  "cv": "StratifiedKFold(n_splits=10, shuffle=True, random_state=42)",
+  "holdout": "stratified test_size=91 Cleveland / 81 Statlog; seeds 42,49,56,63,70; arithmetic mean of five results",
+  "positive_class": "1; Cleveland supplied target is 0/1, Statlog source maps 1->0 and 2->1"
+}

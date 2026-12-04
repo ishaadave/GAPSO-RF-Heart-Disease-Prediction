@@ -1,0 +1,48 @@
+{
+    "mode": "full",
+    "settings": {
+        "population": 50,
+        "generations": 30,
+        "fitness_trees": 100,
+        "final_trees": 1000,
+        "inner_folds": 3,
+        "pso_iterations": 3
+    },
+    "crossover": "single-point",
+    "crossover_probability": 0.5,
+    "tournament_ratio": 0.26,
+    "significant_mutation": 0.001,
+    "cleveland_normal_mutation": 0.07,
+    "statlog_normal_mutation": 0.08,
+    "pso_w": 0.729,
+    "pso_c1": 1.49445,
+    "pso_c2": 1.49445,
+    "pso_velocity_clip": [
+        -4,
+        4
+    ],
+    "fitness": "inner CV accuracy",
+    "rf_max_depth": 10,
+    "rf_min_samples_split": 4,
+    "rf_min_samples_leaf": 2,
+    "rf_criterion": "gini",
+    "rf_max_features": "sqrt",
+    "preprocessing": "training-only MinMaxScaler",
+    "feature_selection": "outer training data only",
+    "significant_features": "published feature priors",
+    "cleveland_target": "supplied binary encoding preserved; clinical label meaning requires verification",
+    "statlog_target": "1 mapped to 0; 2 mapped to 1",
+    "cv_seed": 42,
+    "holdout_seeds": [
+        42,
+        49,
+        56,
+        63,
+        70
+    ],
+    "dataset_sha256": {
+        "cleveland": "7c3014365675306819510a49ff289efbec1d1a6a666a2dc7652f1547b383d859",
+        "statlog": "f5f3b4204c285bafadd85cb735f38b47689f2be7047feb172dcbeab648110bf9"
+    },
+    "source_sha256": "cd143a07fb489f202749ed9173cf13fa721ecd7b6a2d99fdaeeeb3458abdcf2a"
+}

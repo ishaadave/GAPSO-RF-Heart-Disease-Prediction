@@ -1,0 +1,13 @@
+dataset,validation,feature_selection,accuracy_percent,precision_percent,recall_percent,auc_percent,result_type
+Cleveland,10-fold,without,83.14,82.73,87.94,90.13,measured_paper_style
+Cleveland,10-fold,with_fixed_paper_subset,86.39,86.92,89.74,90.45,measured_paper_style
+Cleveland,70/30_mean_of_5,without,80.44,80.14,85.60,88.77,measured_paper_style
+Cleveland,70/30_mean_of_5,with_fixed_paper_subset,81.98,81.70,86.80,88.73,measured_paper_style
+Statlog,10-fold,without,82.96,84.12,77.50,89.11,measured_paper_style
+Statlog,10-fold,with_fixed_paper_subset,82.22,83.59,75.83,88.89,measured_paper_style
+Statlog,70/30_mean_of_5,without,85.68,86.87,80.56,92.06,measured_paper_style
+Statlog,70/30_mean_of_5,with_fixed_paper_subset,84.20,85.45,77.78,91.89,measured_paper_style
+Cleveland,10-fold,with_fixed_paper_subset,87.80,,,92.00,paper_reported
+Cleveland,70/30_mean_of_5,with_fixed_paper_subset,95.60,,,94.00,paper_reported
+Statlog,10-fold,with_fixed_paper_subset,87.78,,,91.00,paper_reported
+Statlog,70/30_mean_of_5,with_fixed_paper_subset,91.40,,,92.60,paper_reported

@@ -1,0 +1,9 @@
+dataset,validation,feature_setting,prior_accuracy_percent,accuracy_percent,fresh_minus_prior_pp
+Cleveland,10-fold CV,all_features,83.14,83.13978494623656,-0.00021505376344066462
+Cleveland,10-fold CV,fixed_paper_subset,86.39,86.38709677419355,-0.0029032258064489724
+Cleveland,70/30 holdout,all_features,80.44,80.43956043956044,-0.00043956043955972746
+Cleveland,70/30 holdout,fixed_paper_subset,81.98,81.97802197802199,-0.0019780219780187736
+Statlog,10-fold CV,all_features,82.96,82.96296296296296,0.002962962962968163
+Statlog,10-fold CV,fixed_paper_subset,82.22,82.22222222222221,0.002222222222215464
+Statlog,70/30 holdout,all_features,85.68,85.67901234567901,-0.0009876543209941246
+Statlog,70/30 holdout,fixed_paper_subset,84.2,84.19753086419753,-0.0024691358024711008

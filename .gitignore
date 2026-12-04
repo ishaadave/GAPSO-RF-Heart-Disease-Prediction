@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+runs/
+
+# Failed and interrupted experiments
+/results_corrected_smoke/
+/results_dynamic_fast/
+/results_dynamic_full/
+
+# Reference documents pending permission review
+/docs/

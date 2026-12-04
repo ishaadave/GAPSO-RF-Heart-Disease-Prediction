@@ -1,0 +1,172 @@
+C:\Users\Mohit\AppData\Roaming\Python\Python314\site-packages\sklearn\svm\_base.py:239: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+C:\Users\Mohit\AppData\Roaming\Python\Python314\site-packages\sklearn\svm\_base.py:239: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+
+[STEP 1] Running Multivariate Statistical Analysis & Preprocessing...
+
+======================================================================
+Table 3: Statistics of attributes when Num = 1
+======================================================================
+ Feature  Cleveland_Mean  Cleveland_Std  Statlog_Mean  Statlog_Std
+     Age       52.496970       9.550651     56.591667     8.116273
+     Sex        0.563636       0.497444      0.833333     0.374241
+      Cp        1.375758       0.952222      3.616667     0.779823
+Trestbps      129.303030      16.169613    134.441667    19.095424
+    Chol      242.230303      53.552872    256.466667    47.969166
+     Fbs        0.139394       0.347412      0.141667     0.350170
+ Restecg        0.593939       0.504818      1.225000     0.974140
+ Thalach      158.466667      19.174276    138.858333    23.130719
+   Exang        0.139394       0.347412      0.550000     0.499580
+ Oldpeak        0.583030       0.780683      1.584167     1.282067
+   Slope        1.593939       0.593635      1.816667     0.564843
+      Ca        0.363636       0.848894      1.150000     1.034286
+    Thal        2.121212       0.465752      5.833333     1.769648
+
+======================================================================
+Table 4: Statistics of attributes when Num = 0
+======================================================================
+ Feature  Cleveland_Mean  Cleveland_Std  Statlog_Mean  Statlog_Std
+     Age       56.601449       7.962082     52.706667     9.509830
+     Sex        0.826087       0.380416      0.553333     0.498813
+      Cp        0.478261       0.905920      2.820000     0.927362
+Trestbps      134.398551      18.729944    128.866667    16.457660
+    Chol      251.086957      49.454614    244.213333    54.019085
+     Fbs        0.159420       0.367401      0.153333     0.361516
+ Restecg        0.449275       0.541321      0.860000     0.990085
+ Thalach      139.101449      22.598782    158.333333    19.283357
+   Exang        0.550725       0.499232      0.153333     0.361516
+ Oldpeak        1.585507       1.300340      0.622667     0.800851
+   Slope        1.166667       0.561324      1.400000     0.590757
+      Ca        1.166667       1.043460      0.286667     0.648557
+    Thal        2.543478       0.684762      3.786667     1.556914
+
+======================================================================
+Table 5: T2 metric for all attributes in Cleveland dataset
+======================================================================
+ Feature        Sp     X1-X0          T2
+     Age  8.827614 -4.104480  143.414563
+     Sex  0.444178 -0.262451   11.653548
+      Cp  0.931148  0.897497   65.008119
+Trestbps 17.334947 -5.095520  112.557643
+    Chol 51.687551 -8.856653  114.044344
+     Fbs  0.356510 -0.020026    0.084538
+ Restecg  0.521432  0.144664    3.016085
+ Thalach 20.732938 19.365217 1359.265531
+   Exang  0.416513 -0.411331   30.526314
+ Oldpeak  1.017205 -1.002477   74.243914
+   Slope  0.578929  0.427273   23.697672
+      Ca  0.937450 -0.803030   51.693507
+    Thal  0.565434 -0.422266   23.697943
+
+======================================================================
+Table 6: T2 metric for all attributes in Statlog dataset
+======================================================================
+ Feature        Sp      X1-X0          T2
+     Age  8.891049   3.885000  113.171686
+     Sex  0.443499   0.280000   11.785068
+      Cp  0.861850   0.796667   49.094218
+Trestbps 17.628906   5.575000  117.536598
+    Chol 51.332741  12.253333  194.994691
+     Fbs  0.356478  -0.011667    0.025455
+ Restecg  0.983005   0.365000    9.035219
+ Thalach 20.991701 -19.475000 1204.525619
+   Exang  0.422820   0.396667   24.808727
+ Oldpeak  1.014525   0.961500   60.749741
+   Slope  0.579250   0.416667   19.981132
+      Ca  0.819832   0.863333   60.609500
+    Thal  1.651374   2.046667  169.105398
+
+======================================================================
+Table 7: Correlation analysis in Cleveland dataset
+======================================================================
+             Cp     Slope        Ca      Thal     Exang
+Cp     1.000000  0.119717 -0.181053 -0.161736 -0.394280
+Slope  0.119717  1.000000 -0.080155 -0.104764 -0.257748
+Ca    -0.181053 -0.080155  1.000000  0.151832  0.115739
+Thal  -0.161736 -0.104764  0.151832  1.000000  0.206754
+Exang -0.394280 -0.257748  0.115739  0.206754  1.000000
+
+======================================================================
+Table 8: Correlation analysis in Statlog dataset
+======================================================================
+               Cp     Slope        Ca     Exang   Oldpeak
+Cp       1.000000  0.136900  0.225890  0.353160  0.167244
+Slope    0.136900  1.000000  0.109498  0.255908  0.609712
+Ca       0.225890  0.109498  1.000000  0.153347  0.255005
+Exang    0.353160  0.255908  0.153347  1.000000  0.274672
+Oldpeak  0.167244  0.609712  0.255005  0.274672  1.000000
+
+[STEP 2] Running GAPSO-RF Feature Selection...
+
+======================================================================
+Table 15: Feature-dimension details for Cleveland and Statlog datasets
+======================================================================
+  DataSet  Original  Selected Feature Subset  Reduced (%)                                           Features
+Cleveland        13                        7        46.15           Cp, Fbs, Restecg, Exang, Slope, Ca, Thal
+  Statlog        13                        9        30.77 Age, Sex, Cp, Fbs, Thalach, Exang, Slope, Ca, Thal
+
+[STEP 3] Running Classification & Benchmark Evaluations...
+
+--- Evaluating Cleveland Dataset ---
+
+======================================================================
+Table 16: Evaluation of FS on Cleveland dataset
+======================================================================
+Validation      FS  Accuracy (%)  Precision (%)  Recall (%)  AUC (%)
+   10-fold Without         83.14          82.73       87.94    90.13
+   10-fold    With         86.39          86.92       89.74    90.45
+   Holdout Without         80.44          80.14       85.60    88.77
+   Holdout    With         81.98          81.70       86.80    88.73
+
+--- Evaluating Statlog Dataset ---
+
+======================================================================
+Table 14: Evaluation of FS on Statlog dataset
+======================================================================
+Validation      FS  Accuracy (%)  Precision (%)  Recall (%)  AUC (%)
+   10-fold Without         82.96          84.12       77.50    89.11
+   10-fold    With         82.22          83.59       75.83    88.89
+   Holdout Without         85.68          86.87       80.56    92.06
+   Holdout    With         84.20          85.45       77.78    91.89
+
+--- Evaluating Classifier Comparison on Cleveland (Table 11) ---
+
+======================================================================
+Table 11: Classifier comparison on Cleveland dataset (subset features)
+======================================================================
+                    Model  Replicated (%)  Paper Reported (%)
+Logistic regression (SVM)           69.23               80.22
+                      SVM           76.92               81.32
+           Decision trees           79.12               82.42
+                       NB           75.82               85.71
+              Proposed RF           81.32               95.60
+
+--- Evaluating Classifier Comparison on Statlog (Table 13) ---
+
+======================================================================
+Table 13: Classifier comparison on Statlog dataset (subset features)
+======================================================================
+                    Model  Replicated (%)  Paper Reported (%)
+Logistic regression (SVM)           85.19               83.95
+                      SVM           85.19               83.95
+           Decision trees           67.90               74.07
+                       NB           86.42               88.89
+              Proposed RF           86.42               91.40
+Saved plots\fig2_distributions.png
+Saved plots\fig3a_roc_cleveland_10fold.png
+Saved plots\fig3b_roc_cleveland_holdout.png
+Saved plots\fig4a_roc_statlog_10fold.png
+Saved plots\fig4b_roc_statlog_holdout.png
+
+[STEP 4] Computational Complexity Comparison (Table 17)...
+
+======================================================================
+Table 17: Comparison of computational time of GAPSO-RF with other GA models
+======================================================================
+      Parameter Comparison Proposed GAPSO-RF Conventional GA GA-SVM  GA-NB  GA-CNN
+     Number of generations                30             100    100    100      30
+Optimum classification (%)             87.80           87.13  85.64  83.68   86.39
+             Time (second)           2559.10         7499.98 148.05 111.41 9185.88
+
+[DONE] Replication completed in 167.15 seconds!
