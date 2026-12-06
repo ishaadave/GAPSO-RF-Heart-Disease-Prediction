@@ -341,7 +341,7 @@ For each completed dynamic experiment, the project saves:
 
 ### 15. Conclusion
 
-This project successfully reconstructs the main GAPSO-RF architecture and evaluates its dynamic feature-selection behavior on Cleveland and Statlog datasets.
+This project successfully reconstructs the main **GAPSO-RF** architecture and evaluates its dynamic feature-selection behavior on Cleveland and Statlog datasets.
 
 Both dynamic experiments completed 30 generations and reduced the input features from 13 to 8. The Statlog experiment achieved improved ROC-AUC compared with the all-feature Random Forest baseline, although classification accuracy decreased.
 
